@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "zillodata",
-  "displayName": "ZilloData",
+  "displayName": "Zillow Property Data by ZilloData",
   "version": "1.1.0",
   "description": "U.S. property data from Zillow listings: full home records by address, Zillow URL or zpid, Zestimates and rent Zestimates, and for-sale, rental and sold listing search. Hosted MCP server with OAuth sign-in, plus skills for the REST API.",
   "author": {
@@ -10,7 +10,14 @@
     "url": "https://zillodata.com"
   },
   "homepage": "https://zillodata.com/ai-agents/",
-  "repository": "https://github.com/zillodata/zillodata-plugin",
+  "repository": "https://github.com/zillodata/zillow-mcp-server",
   "license": "MIT",
-  "keywords": ["zillodata", "zillow data", "zestimate", "real estate", "property data", "listings"]
+  "keywords": [
+    "zillodata",
+    "zillow data",
+    "zestimate",
+    "real estate",
+    "property data",
+    "listings"
+  ]
 }

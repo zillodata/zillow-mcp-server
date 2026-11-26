@@ -8,18 +8,25 @@
     "url": "https://zillodata.com"
   },
   "homepage": "https://zillodata.com/ai-agents/",
-  "repository": "https://github.com/zillodata/zillodata-plugin",
+  "repository": "https://github.com/zillodata/zillow-mcp-server",
   "license": "MIT",
-  "keywords": ["zillodata", "zestimate", "real estate", "property data"],
+  "keywords": [
+    "zillodata",
+    "zestimate",
+    "real estate",
+    "property data"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "ZilloData",
-    "shortDescription": "U.S. home records, Zestimates and listing search",
+    "displayName": "Zillow Property Data by ZilloData",
+    "shortDescription": "Zillow property data: home records, Zestimates, listing search",
     "longDescription": "Look up any U.S. home by street address, Zillow URL or zpid and get price, Zestimate, rent Zestimate, facts, photos, schools, tax and price history. Search for-sale, rental and sold listings inside a map area. Independent service, not affiliated with Zillow Group, Inc.",
     "developerName": "ZilloData",
     "category": "Data",
-    "capabilities": ["Read"],
+    "capabilities": [
+      "Read"
+    ],
     "websiteURL": "https://zillodata.com",
     "privacyPolicyURL": "https://zillodata.com/legal/privacy/",
     "termsOfServiceURL": "https://zillodata.com/legal/terms/",

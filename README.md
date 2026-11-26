@@ -1,6 +1,6 @@
-# ZilloData plugin
+# Zillow MCP server and agent plugin (ZilloData)
 
-U.S. property data from Zillow listings for AI agents: full home records by street address, Zillow URL or zpid, Zestimates and rent Zestimates, and for-sale, rental and sold listing search. Website: [zillodata.com](https://zillodata.com)
+Zillow property data for AI agents: full home records by street address, Zillow URL or zpid, Zestimates and rent Zestimates, and for-sale, rental and sold listing search. Website: [zillodata.com](https://zillodata.com)
 
 This plugin connects the hosted ZilloData MCP server (`https://api.zillodata.com/mcp`, OAuth sign-in, no key to paste) and adds four skills for the REST API. New accounts get 100 free credits, no card.
 
@@ -9,7 +9,7 @@ This plugin connects the hosted ZilloData MCP server (`https://api.zillodata.com
 **Claude Code**
 
 ```
-/plugin marketplace add zillodata/zillodata-plugin
+/plugin marketplace add zillodata/zillow-mcp-server
 /plugin install zillodata@zillodata
 ```
 
@@ -18,13 +18,13 @@ This plugin connects the hosted ZilloData MCP server (`https://api.zillodata.com
 **Gemini CLI**
 
 ```
-gemini extensions install https://github.com/zillodata/zillodata-plugin
+gemini extensions install https://github.com/zillodata/zillow-mcp-server
 ```
 
 **Grok Build**
 
 ```
-grok plugin install zillodata/zillodata-plugin
+grok plugin install zillodata/zillow-mcp-server
 ```
 
 **Codex**: add this repository as a plugin source, or add `https://api.zillodata.com/mcp` as a streamable HTTP MCP server.

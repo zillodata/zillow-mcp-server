@@ -1,7 +1,7 @@
 {
   "name": "zillodata",
   "version": "1.1.0",
-  "description": "U.S. property data from Zillow listings: home records, Zestimates and listing search through the hosted ZilloData MCP server.",
+  "description": "Zillow property data for Gemini CLI: U.S. home records, Zestimates and listing search through the hosted ZilloData MCP server.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "zillodata": {
