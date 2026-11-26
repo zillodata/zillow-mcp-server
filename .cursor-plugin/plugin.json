@@ -1,0 +1,17 @@
+{
+  "name": "zillodata",
+  "displayName": "ZilloData",
+  "version": "1.1.0",
+  "description": "U.S. property data from Zillow listings: home records by address, URL or zpid, Zestimates, and for-sale, rental and sold listing search.",
+  "author": {
+    "name": "ZilloData",
+    "email": "support@zillodata.com"
+  },
+  "homepage": "https://zillodata.com/ai-agents/",
+  "repository": "https://github.com/zillodata/zillodata-plugin",
+  "license": "MIT",
+  "keywords": ["zillodata", "zillow data", "zestimate", "real estate", "property data"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

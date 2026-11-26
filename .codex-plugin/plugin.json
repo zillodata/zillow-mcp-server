@@ -1,0 +1,34 @@
+{
+  "name": "zillodata",
+  "version": "1.1.0",
+  "description": "U.S. property data from Zillow listings through the hosted ZilloData MCP server and REST API skills.",
+  "author": {
+    "name": "ZilloData",
+    "email": "support@zillodata.com",
+    "url": "https://zillodata.com"
+  },
+  "homepage": "https://zillodata.com/ai-agents/",
+  "repository": "https://github.com/zillodata/zillodata-plugin",
+  "license": "MIT",
+  "keywords": ["zillodata", "zestimate", "real estate", "property data"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ZilloData",
+    "shortDescription": "U.S. home records, Zestimates and listing search",
+    "longDescription": "Look up any U.S. home by street address, Zillow URL or zpid and get price, Zestimate, rent Zestimate, facts, photos, schools, tax and price history. Search for-sale, rental and sold listings inside a map area. Independent service, not affiliated with Zillow Group, Inc.",
+    "developerName": "ZilloData",
+    "category": "Data",
+    "capabilities": ["Read"],
+    "websiteURL": "https://zillodata.com",
+    "privacyPolicyURL": "https://zillodata.com/legal/privacy/",
+    "termsOfServiceURL": "https://zillodata.com/legal/terms/",
+    "defaultPrompt": [
+      "Use ZilloData to get the Zestimate and rent Zestimate for 2208 Juniper Hollow Ln, Columbus, OH 43221.",
+      "Use ZilloData to list 3-bedroom homes for sale in a map area under $450,000."
+    ],
+    "brandColor": "#0041D9",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

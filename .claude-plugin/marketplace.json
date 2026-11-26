@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "zillodata",
+  "description": "ZilloData plugin for Claude Code: U.S. property data, Zestimates and listing search.",
+  "owner": {
+    "name": "ZilloData",
+    "email": "support@zillodata.com",
+    "url": "https://zillodata.com"
+  },
+  "plugins": [
+    {
+      "name": "zillodata",
+      "source": "./",
+      "description": "U.S. property data from Zillow listings: home records, Zestimates and listing search, through the hosted ZilloData MCP server.",
+      "version": "1.1.0",
+      "category": "data",
+      "homepage": "https://zillodata.com/ai-agents/"
+    }
+  ]
+}
