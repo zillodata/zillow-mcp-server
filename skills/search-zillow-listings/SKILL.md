@@ -111,7 +111,7 @@ Add `format=csv` or `format=ndjson` to get rows ready for a spreadsheet or a dat
 | 400 | `missing_input`, `invalid_bbox`, `invalid_filters` | Send a numeric bbox with west < east and south < north, and a valid status |
 | 400 | `invalid_status` | Use `for_sale`, `for_rent`, or `sold` |
 | 400 | `invalid_search_url` | Search URLs must come from zillow.com and include `searchQueryState` |
-| 402 | `out_of_credits` | Ask the user to add credits at https://zillodata.com/console/billing |
+| 402 | `out_of_credits` | Stop and show the user the link in `error.details.upgrade_url` (also in the message). It opens a page to pick a plan or credit pack and pay, no login |
 | 429 | `rate_limited` | Wait, then retry with backoff |
 
 ## Tips

@@ -112,7 +112,7 @@ Each costs 1 credit and returns only that part of the record:
 |---|---|---|
 | 400 | `missing_url`, `invalid_url`, `missing_address`, `invalid_address`, `invalid_zpid` | Fix the input. URLs must be zillow.com property links; zpids are digits only |
 | 401 | `missing_api_key`, `invalid_api_key` | Ask the user for a valid ZilloData key |
-| 402 | `out_of_credits` | Ask the user to add credits at https://zillodata.com/console/billing |
+| 402 | `out_of_credits` | Stop and show the user the link in `error.details.upgrade_url` (also in the message). It opens a page to pick a plan or credit pack and pay, no login |
 | 404 | `property_not_found` | Nothing matched. Try a fuller address or a listing URL |
 | 429 | `rate_limited` | Wait, then retry with backoff |
 | 502 / 504 | `property_lookup_failed`, `lookup_timeout` | Retry once. For many homes, use `POST /v1/properties/batch` |

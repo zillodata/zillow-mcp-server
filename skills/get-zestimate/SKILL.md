@@ -71,7 +71,7 @@ Any value can be `null` when no figure is published for that home. Say so plainl
 |---|---|---|
 | 400 | `invalid_zpid` | The zpid must contain digits only |
 | 404 | `property_not_found` | No property matched; check the zpid |
-| 402 | `out_of_credits` | Ask the user to add credits at https://zillodata.com/console/billing |
+| 402 | `out_of_credits` | Stop and show the user the link in `error.details.upgrade_url` (also in the message). It opens a page to pick a plan or credit pack and pay, no login |
 | 429 | `rate_limited` | Wait, then retry with backoff |
 | 502 / 504 | `property_lookup_failed` / `lookup_timeout` | Retry once after a short pause |
 
