@@ -31,6 +31,8 @@ grok plugin install zillodata/zillow-mcp-server
 
 **Claude.ai, ChatGPT and other chat apps**: add a custom connector with the URL `https://api.zillodata.com/mcp`.
 
+**Clients that only run local servers** (such as Claude Desktop's config file): use the open-source stdio server [zillodata/zillow-api-mcp](https://github.com/zillodata/zillow-api-mcp), with 13 tools, prompts and resources. Run it with `npx -y github:zillodata/zillow-api-mcp` and `ZILLODATA_KEY` set.
+
 **Skills only, any agent**: install the four REST API skills with the [skills](https://skills.sh) CLI.
 
 ```
